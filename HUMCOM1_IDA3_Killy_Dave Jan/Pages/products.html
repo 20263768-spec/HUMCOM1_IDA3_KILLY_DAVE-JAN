@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Products | Urban Threads</title><link rel="stylesheet" href="css/style.css"></head><body>
+<header>
+<a class="logo" href="index.html">URBAN THREADS</a>
+<nav aria-label="Main navigation">
+<a href="index.html" >Home</a>
+<a href="products.html" class="active" aria-current="page">Products</a>
+<a href="about.html" >About</a>
+<a href="contact.html" >Contact</a>
+<a href="media.html" >Media</a>
+<a href="account.html" >My Account</a>
+<a href="cart.html" >Cart (<span id="cartCount">0</span>)</a>
+</nav></header>
+<main><section><h1 class="section-title">OUR PRODUCTS</h1><p class="subtitle">Find your favorite T-shirt at Urban Threads.</p>
+<div class="filter"><div style="flex:1"><label for="search">Search Products</label><input id="search" type="text" placeholder="Search products..." oninput="displayProducts()"></div>
+<div style="flex:1"><label for="category">Filter by Category</label><select id="category" onchange="displayProducts()"><option value="">All Categories</option><option value="Basic">Basic</option><option value="Graphic">Graphic</option><option value="Oversized">Oversized</option><option value="New">New Arrivals</option></select></div></div>
+<div class="products" id="productList"></div></section>
+<div class="modal" id="productModal" aria-hidden="true"><div class="modal-card">
+<button class="modal-close" onclick="closeProductDetails()" aria-label="Close details">CLOSE ✕</button>
+<div class="product-details-layout"><div><img id="detailMainImage" class="product-main-image" src="" alt="Selected T-shirt"></div>
+<div class="details-info"><h1 id="detailProductName"></h1><div class="details-price" id="detailProductPrice"></div><div class="rating">★★★★★ <span>5.0</span></div>
+<p class="details-description" id="detailProductDescription"></p><div class="size-heading">Size</div><div class="size-options">
+<button class="selected" onclick="selectDetailSize(this)">S</button><button onclick="selectDetailSize(this)">M</button><button onclick="selectDetailSize(this)">L</button><button onclick="selectDetailSize(this)">XL</button></div>
+<h2 class="quantity-title">Quantity</h2><div class="quantity-control"><button onclick="changeDetailQuantity(-1)">−</button><input id="detailQuantity" type="number" min="1" max="99" value="1"><button onclick="changeDetailQuantity(1)">+</button></div>
+<div class="detail-actions"><button onclick="addDetailToCart()">ADD TO CART</button><button class="btn-white" onclick="buyDetailNow()">BUY NOW</button></div>
+<div class="detail-accordion"><details><summary>Shipping Info</summary><p>Shipping fees and delivery times may vary depending on your location. Order details will be confirmed during checkout.</p></details><details><summary>Return Policy</summary><p>For this student demo store, contact Urban Threads about an incorrect or damaged item. Keep the product unused and retain its original packaging.</p></details></div></div></div></div></div></main>
+<footer><h2>URBAN THREADS</h2><p>Wear Your Own Style.</p>
+<p style="margin-top:18px"><a href="index.html">Home</a> | <a href="products.html">Products</a> | <a href="about.html">About</a> | <a href="contact.html">Contact</a> | <a href="media.html">Media</a></p>
+<p>© 2026 Urban Threads. All Rights Reserved.</p><p>Student Project Demonstration Website</p></footer>
+<script src="js/script.js"></script></body></html>

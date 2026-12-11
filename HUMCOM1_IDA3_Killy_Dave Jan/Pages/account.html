@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Account | Urban Threads</title><link rel="stylesheet" href="css/style.css"></head><body>
+<header>
+<a class="logo" href="index.html">URBAN THREADS</a>
+<nav aria-label="Main navigation">
+<a href="index.html" >Home</a>
+<a href="products.html" >Products</a>
+<a href="about.html" >About</a>
+<a href="contact.html" >Contact</a>
+<a href="media.html" >Media</a>
+<a href="account.html" class="active" aria-current="page">My Account</a>
+<a href="cart.html" >Cart (<span id="cartCount">0</span>)</a>
+</nav></header>
+<main><section><h1 class="section-title">MY ACCOUNT</h1><p class="subtitle">Login or register before purchasing products.</p><div id="accountContent">
+<div class="two-column"><div class="form-box"><h2>Login</h2><form onsubmit="login(event)"><label for="loginEmail">Email Address</label><input type="email" id="loginEmail" placeholder="Email Address" autocomplete="email" required><label for="loginPassword">Password</label><input type="password" id="loginPassword" placeholder="Password" autocomplete="current-password" required><button type="submit">LOGIN</button></form></div>
+<div class="form-box"><h2>Create Account</h2><form onsubmit="register(event)"><label for="registerName">Full Name</label><input type="text" id="registerName" placeholder="Full Name" required><label for="registerEmail">Email Address</label><input type="email" id="registerEmail" placeholder="Email Address" required><label for="registerPassword">Password (minimum 6 characters)</label><input type="password" id="registerPassword" placeholder="Password (minimum 6 characters)" minlength="6" required><button type="submit">REGISTER</button></form></div></div></div>
+<div class="notice">This is a student demonstration website. Account details are saved in your browser only. Do not use your real password.</div></section></main>
+<footer><h2>URBAN THREADS</h2><p>Wear Your Own Style.</p>
+<p style="margin-top:18px"><a href="index.html">Home</a> | <a href="products.html">Products</a> | <a href="about.html">About</a> | <a href="contact.html">Contact</a> | <a href="media.html">Media</a></p>
+<p>© 2026 Urban Threads. All Rights Reserved.</p><p>Student Project Demonstration Website</p></footer>
+<script src="js/script.js"></script></body></html>
