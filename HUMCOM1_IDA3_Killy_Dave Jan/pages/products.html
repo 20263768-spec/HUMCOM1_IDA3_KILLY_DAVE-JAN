@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Urban Threads clothing store - modern T-shirts and streetwear.">
+  <title>Products | Urban Threads</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+
+<header>
+  <div class="logo">URBAN THREADS</div>
+  <nav aria-label="Main navigation">
+    <a href="index.html" data-page>Home</a>
+    <a href="products.html" data-page>Products</a>
+    <a href="about.html" data-page>About</a>
+    <a href="contact.html" data-page>Contact</a>
+    <a href="media.html" data-page>Media</a>
+    <a href="my-account.html" data-page>My Account</a>
+    <a href="cart.html" data-page>Cart (<span id="cartCount">0</span>)</a>
+  </nav>
+</header>
+
+<main>
+<section>
+
+        <h1 class="section-title">OUR PRODUCTS</h1>
+
+        <p class="subtitle">
+            Find your favorite T-shirt at Urban Threads.
+        </p>
+
+        <div class="filter">
+
+            <div style="flex:1;">
+                <label for="search">Search Products</label>
+                <input
+                    type="text"
+                    id="search"
+                    placeholder="Search products..."
+                    oninput="displayProducts()"
+                >
+				
+            </div>
+
+            <div style="flex:1;">
+                <label for="category">Filter by Category</label>
+                <select id="category" onchange="displayProducts()">
+                <option value="">All Categories</option>
+                <option value="Basic">Basic</option>
+                <option value="Graphic">Graphic</option>
+                <option value="Oversized">Oversized</option>
+                <option value="New">New Arrivals</option>
+                </select>
+            </div>
+
+        </div>
+
+        <div class="products" id="productList"></div>
+
+    </section>
+</main>
+
+<footer>
+  <h2>URBAN THREADS</h2>
+  <p>Wear Your Own Style.</p>
+  <div class="footer-links" aria-label="Footer navigation">
+    <a href="index.html">Home</a> |
+    <a href="products.html">Products</a> |
+    <a href="about.html">About</a> |
+    <a href="contact.html">Contact</a> |
+    <a href="media.html">Media</a> |
+    <a href="my-account.html">My Account</a> |
+    <a href="cart.html">Cart</a>
+  </div>
+  <p>© 2026 Urban Threads. All Rights Reserved.</p>
+  <p>Student Project Demonstration Website</p>
+</footer>
+
+</body>
+</html>

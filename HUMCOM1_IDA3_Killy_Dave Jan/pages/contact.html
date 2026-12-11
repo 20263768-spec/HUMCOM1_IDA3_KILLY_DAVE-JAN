@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Urban Threads clothing store - modern T-shirts and streetwear.">
+  <title>Contact | Urban Threads</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+
+<header>
+  <div class="logo">URBAN THREADS</div>
+  <nav aria-label="Main navigation">
+    <a href="index.html" data-page>Home</a>
+    <a href="products.html" data-page>Products</a>
+    <a href="about.html" data-page>About</a>
+    <a href="contact.html" data-page>Contact</a>
+    <a href="media.html" data-page>Media</a>
+    <a href="my-account.html" data-page>My Account</a>
+    <a href="cart.html" data-page>Cart (<span id="cartCount">0</span>)</a>
+  </nav>
+</header>
+
+<main>
+<section>
+
+        <h1 class="section-title">CONTACT US</h1>
+
+        <p class="subtitle">
+            Have questions? We would love to hear from you.
+        </p>
+
+        <div class="two-column">
+
+            <div>
+
+                <h2>Contact Information</h2>
+
+                <p style="margin-top:20px;">
+                    <b>Email:</b> hello@urbanthreads.example
+                </p>
+
+                <p><b>Phone:</b> +63 900 000 0000</p>
+
+                <p><b>Location:</b> Philippines</p>
+
+                <p style="margin-top:20px;">
+                    Contact us for questions about our products,
+                    orders, and services.
+                </p>
+
+            </div>
+
+            <div class="form-box">
+
+                <h2>Send a Message</h2>
+
+                <form onsubmit="sendMessage(event)">
+
+                    <label for="contactName">Your Name</label>
+                    <input type="text" id="contactName" name="contactName"
+                        placeholder="Enter your name" autocomplete="name" required>
+
+                    <label for="contactEmail">Your Email</label>
+                    <input type="email" id="contactEmail" name="contactEmail"
+                        placeholder="Enter your email" autocomplete="email" required>
+
+                    <label for="contactSubject">Subject</label>
+                    <input type="text" id="contactSubject" name="contactSubject"
+                        placeholder="Enter a subject">
+
+                    <label for="contactMessage">Your Message</label>
+                    <textarea id="contactMessage" name="contactMessage" rows="5"
+                        placeholder="Write your message" required></textarea>
+
+                    <button type="submit">
+                        SEND MESSAGE
+                    </button>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </section>
+</main>
+
+<footer>
+  <h2>URBAN THREADS</h2>
+  <p>Wear Your Own Style.</p>
+  <div class="footer-links" aria-label="Footer navigation">
+    <a href="index.html">Home</a> |
+    <a href="products.html">Products</a> |
+    <a href="about.html">About</a> |
+    <a href="contact.html">Contact</a> |
+    <a href="media.html">Media</a> |
+    <a href="my-account.html">My Account</a> |
+    <a href="cart.html">Cart</a>
+  </div>
+  <p>© 2026 Urban Threads. All Rights Reserved.</p>
+  <p>Student Project Demonstration Website</p>
+</footer>
+
+</body>
+</html>
